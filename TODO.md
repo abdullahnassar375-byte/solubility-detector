@@ -1,0 +1,8 @@
+- [ ] Add real-time temperature slider to calculator.html and update script.js for dynamic calculation
+- [ ] Create an interactive solubility quiz page (quiz.html) with questions and feedback
+- [ ] Add expandable sections to project.html (materials, methodology, results, recommendations)
+- [ ] Add expandable sections to about.html (school info, project team, stem program, environmental impact, conclusion)
+- [ ] Implement dark mode toggle button in navigation and update styles.css for dark theme
+- [ ] Enhance navigation with hover animations and active state indicators
+- [ ] Update navigation links to include the new quiz page
+- [ ] Test all new interactive features across pages

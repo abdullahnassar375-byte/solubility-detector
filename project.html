@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Details - Smart Solubility Detector</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav>
+    <div class="nav-container">
+      <img class="logo" src="logo_1.png" alt="SSD">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="project.html">Project</a></li>
+        <li><a href="calculator.html">Calculator</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="test-plan.html">Test Plan</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button id="dark-mode-toggle" class="dark-mode-btn">🌙</button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <h1 class="animate-fade-in">Project Details </h1>
+      <p class="animate-slide-up">In-depth look at our Smart Solubility Detector</p>
+    </div>
+    <div class="hero-bg solubility-bg"></div>
+  </header>
+
+  <main>
+    <section class="project-details animate-on-scroll">
+      <h2>Project Idea</h2>
+      <p>
+        The Smart Solubility Detector is based on a microcontroller and an NTC thermistor sensor. It measures the temperature of an aqueous solution and compares the data with programmed solubility equations to determine whether the solution is unsaturated, saturated, or supersaturated. The device is accurate, safe, low-cost, and easy to use.
+      </p>
+    </section>
+
+    <section class="materials animate-on-scroll expandable">
+      <h2 class="expand-toggle">Materials Used <span class="toggle-icon">+</span></h2>
+      <div class="expand-content">
+        <ul>
+          <li>Microcontroller (ATmega-based Arduino)</li>
+          <li>NTC Thermistor (reused from a thermal mug)</li>
+          <li>Breadboard and jumper wires</li>
+          <li>Resistors and potentiometer</li>
+          <li>Beaker</li>
+          <li>Recycled electronic components</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="methodology animate-on-scroll expandable">
+      <h2 class="expand-toggle">Methodology <span class="toggle-icon">+</span></h2>
+      <div class="expand-content">
+        <p>
+          The NTC thermistor measures the temperature of the solution and sends the data to the microcontroller. Using programmed linear solubility equations, the system calculates the saturation point for salts such as NaCl, KCl, and LiCl. The microcontroller then determines the state of the solution automatically.
+        </p>
+      </div>
+    </section>
+
+    <section class="results animate-on-scroll expandable">
+      <h2 class="expand-toggle">Results <span class="toggle-icon">+</span></h2>
+      <div class="expand-content">
+        <p>
+          The prototype successfully identified the saturation point of aqueous solutions at different temperatures. The results matched theoretical solubility equations and thermodynamic principles such as Le Chatelier's Principle and the van't Hoff relation.
+        </p>
+      </div>
+    </section>
+
+    <section class="recommendations animate-on-scroll expandable">
+      <h2 class="expand-toggle">Future Recommendations <span class="toggle-icon">+</span></h2>
+      <div class="expand-content">
+        <ul>
+          <li>Use more accurate temperature sensors such as PT100 or DS18B20</li>
+          <li>Add waterproof and heat-resistant casing</li>
+          <li>Include a display for real-time readings</li>
+          <li>Add a stirrer to ensure uniform temperature</li>
+          <li>Improve insulation to reduce heat loss</li>
+          <li>Use multiple sensors for higher reliability</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Capstone Project © 2025 | Bani Sweif STEM School</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
